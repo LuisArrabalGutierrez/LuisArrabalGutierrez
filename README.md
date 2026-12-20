@@ -159,53 +159,23 @@
   </tr>
 </table>
 
-<br/>
-
-<div align="center">
-  <a href="https://github.com/LuisArrabalGutierrez">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuisArrabalGutierrez&repo=tutor-ai&theme=synthwave&bg_color=0d1117&title_color=00f5d4&icon_color=ff2a85&border_color=7b2cbf" />
-  </a>
-  <a href="https://github.com/LuisArrabalGutierrez">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuisArrabalGutierrez&repo=georide-ai&theme=synthwave&bg_color=0d1117&title_color=00f5d4&icon_color=ff2a85&border_color=7b2cbf" />
-  </a>
-</div>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 🏆 Certifications & Credentials
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Google_Cloud_Certified-Generative_AI_Leader-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/University_of_Helsinki-Full_Stack_Open-000000?style=for-the-badge&logo=react&logoColor=00F5D4" />
-  <img src="https://img.shields.io/badge/LangChain_Academy-LangGraph_%26_Deep_Agents-1C3C3C?style=for-the-badge&logo=langchain&logoColor=10B981" />
-</div>
+<br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-### 📊 GitHub Telemetry & Activity
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LuisArrabalGutierrez&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
-</div>
+- <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" /> &nbsp; **Google Cloud Certified: Generative AI Leader** — *Google Cloud* (Nov 2026)
 
 <br/>
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=LuisArrabalGutierrez&show_icons=true&include_all_commits=true&count_private=true&theme=synthwave&bg_color=0d1117&title_color=00f5d4&icon_color=ff2a85&text_color=e2e8f0&border_color=7b2cbf" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisArrabalGutierrez&layout=compact&langs_count=8&theme=synthwave&bg_color=0d1117&title_color=00f5d4&text_color=e2e8f0&border_color=7b2cbf" />
-</div>
+- <img src="https://img.shields.io/badge/University_of_Helsinki-000000?style=flat-square&logo=react&logoColor=00F5D4" /> &nbsp; **Full Stack Open (Modern Web Development)** — *University of Helsinki* (2026)
 
 <br/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=LuisArrabalGutierrez&theme=synthwave&background=0d1117&border=7b2cbf&ring=00f5d4&fire=ff2a85&currStreakLabel=00f5d4" alt="GitHub Streak" />
-</div>
+- <img src="https://img.shields.io/badge/LangChain_Academy-1C3C3C?style=flat-square&logo=langchain&logoColor=10B981" /> &nbsp; **LangChain Foundations, LangGraph & Deep Agents** — *LangChain Academy* (2026)
 
 <br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisArrabalGutierrez&bg_color=0d1117&color=00f5d4&line=ff2a85&point=ffffff&area=true&hide_border=false&border_color=7b2cbf" alt="Contribution Activity Graph" />
-</div>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,35:ff2a85,70:7b2cbf,100:0d1117&height=120&section=footer" />
