@@ -1,3 +1,63 @@
+Skip to content
+LuisArrabalGutierrez
+LuisArrabalGutierrez
+Repository navigation
+Code
+Issues
+Pull requests
+Agents
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+LuisArrabalGutierrez/LuisArrabalGutierrez is a special repository: its README.md will appear on your profile!
+LuisArrabalGutierrez
+/
+README.md
+in
+main
+
+Edit
+
+Preview
+Indent mode
+
+Spaces
+Indent size
+
+2
+Line wrap mode
+
+Soft wrap
+Editing README.md file contents
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
 ### AI & Backend Systems Engineer
 
 I build deterministic backend infrastructure around non-deterministic models—focusing on low-latency retrieval, multi-agent orchestration, and hardened execution sandboxes.
@@ -23,3 +83,7 @@ I build deterministic backend infrastructure around non-deterministic models—f
 - **AI & Retrieval:** LangGraph, Model Context Protocol (MCP), PostgreSQL (`pgvector` HNSW), Gemini API, Groq, Input/Output Guardrails
 - **Backend & Systems:** Python (`FastAPI`, `Pydantic`, `uv`), C++, TypeScript, Node.js, WebSockets, Redis, BullMQ
 - **Infrastructure:** Docker (`cgroups`, read-only rootfs, `tmpfs`), Podman, gVisor, Linux, GitHub Actions
+
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+Ningún archivo seleccionado
+Attach files by dragging & dropping, selecting or pasting them.
