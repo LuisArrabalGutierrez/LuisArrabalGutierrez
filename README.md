@@ -1,6 +1,3 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:7b2cbf,70:ff2a85,100:00f5d4&height=230&section=header&text=Luis%20Arrabal%20Guti%C3%A9rrez&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Backend%20Systems%20Engineer%20%E2%80%A2%20Multi-Agent%20Infrastructure&descSize=18&descAlignY=58&animation=fadeIn" />
-</div>
 
 <div align="center">
   <a href="https://luisarrabalgutierrez.vercel.app">
@@ -169,7 +166,7 @@
 
 <br/>
 
-- <img src="https://img.shields.io/badge/University_of_Helsinki-000000?style=flat-square&logo=react&logoColor=00F5D4" /> &nbsp; **Full Stack Open (Modern Web Development)** — *University of Helsinki* (2026)
+- <img src="https://img.shields.io/badge/University_of_Helsinki-000000?style=flat-square&logo=react&logoColor=00F5D4" /> &nbsp; **Full Stack Open (Modern Web Development)** — *University of Helsinki* (2023)
 
 <br/>
 
